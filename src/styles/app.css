@@ -1,0 +1,12 @@
+/* Light, minimal tweaks on top of Semantic UI */
+body { background: #f7f8fa; }
+.ui.container > .ui.segment { box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-radius: 14px; }
+.tag-pill {
+  display: inline-flex; align-items: center;
+  padding: 4px 10px; border-radius: 999px; margin: 2px; background: #e8f0fe;
+  font-size: 12px;
+}
+.tag-pill .remove { margin-left: 6px; cursor: pointer; }
+.field-note { font-size: 12px; opacity: 0.8; margin-top: 4px; }
+.rich-counter { font-size: 12px; text-align: right; opacity: 0.7; }
+.preview-empty { color: #999; }
